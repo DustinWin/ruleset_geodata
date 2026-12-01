@@ -7,38 +7,37 @@
 [mihomo 内核](https://github.com/MetaCubeX/mihomo) geodata 文件，包括：geosite.dat、geoip.dat、Country.mmdb 和 geoip.metadb、ASN.mmdb（仅限 mihomo 内核）等
 ## 2. 数据源
 ① 每天凌晨 3 点（北京时间 UTC+8）自动构建，由上游项目 [DustinWin/domain-list-custom](https://github.com/DustinWin/domain-list-custom) 和 [DustinWin/geoip](https://github.com/DustinWin/geoip) 提供数据源，可查看[域名列表](https://github.com/DustinWin/domain-list-custom/tree/domains)和 [IP 段列表](https://github.com/DustinWin/geoip/tree/ips)  
-② `geosite,fakeip-filter,📌 fakeip 过滤` 源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp)、[v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 和 [DustinWin/fake_ip_filter.list](https://github.com/DustinWin/ShellCrash/blob/dev/public/fake_ip_filter.list) 组合（搭载 mihomo 内核或 sing-box 内核时，可使该规则集内的域名走 realip）  
+② `geosite,fakeip-filter,📌 fakeip 过滤` 源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp)、[v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 和 [DustinWin/fake_ip_filter.list](https://github.com/juewuy/ShellCrash/blob/dev/public/fake_ip_filter.list) 组合（搭载 mihomo 内核或 sing-box 内核时，可使该规则集内的域名走 realip）  
 ③ `geosite,fakeip-filter,📌 fakeip 过滤` （精简版）源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp) 和 [v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 组合（推荐搭配 [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) 且 DNS 配置 mix 混合模式时使用）  
 ④ `geosite,ads,🛑 广告域名` 源采用 [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)  
-⑤ `geosite,private,🔒 私有网络` 源采用 [v2fly/domain-list-community/private](https://github.com/v2fly/domain-list-community/blob/master/data/private) 和 [blackmatrix7/ios_rule_script/Lan](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Lan)（仅域名）组合，并添加主流 [Dashboard 在线面板](https://github.com/DustinWin/proxy-tools/releases/tag/Dashboard)域名（`yacd.metacubex.one`、`metacubex.github.io`、`metacubexd.pages.dev`、`zephyruso.github.io`、`board.zash.run.place`、`dash.sing-box.app` 和 `sing-box-dashboard.sagernet.org`）  
+⑤ `geosite,private,🔒 私有网络` 源采用 [v2fly/domain-list-community/private](https://github.com/v2fly/domain-list-community/blob/master/data/private) ，并添加主流 [Dashboard 在线面板](https://github.com/DustinWin/proxy-tools/releases/tag/Dashboard)域名（`yacd.metacubex.one`、`metacubex.github.io`、`metacubexd.pages.dev`、~~`zephyruso.github.io`、`board.zash.run.place`~~（已下线）、`dash.sing-box.app` 和 `sing-box-dashboard.sagernet.org`）  
 ⑥ `geosite,trackerslist,📋 Trackerslist` 源采用 [XIU2/TrackersListCollection](https://github.com/XIU2/TrackersListCollection/blob/master/all.txt)（仅域名）和 [ngosang/trackerslist](https://github.com/ngosang/trackerslist/blob/master/trackers_all.txt) 组合（若使用该规则集，仅需使其走 realip 即可）  
 ⑦ `geosite,microsoft-cn,🪟 微软服务` 源采用 [v2fly/domain-list-community/microsoft@cn](https://github.com/v2fly/domain-list-community/blob/master/data/microsoft)  
 ⑧ `geosite,apple-cn,🍎 苹果服务` 源采用 [v2fly/domain-list-community/apple@cn](https://github.com/v2fly/domain-list-community/blob/master/data/apple) 和 [felixonmars/dnsmasq-china-list/apple.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/apple.china.conf) 组合  
-⑨ `geosite,google-cn,🇬 谷歌服务` 源采用 [v2fly/domain-list-community/google@cn](https://github.com/v2fly/domain-list-community/blob/master/data/google)、[felixonmars/dnsmasq-china-list/google.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/google.china.conf) 和 [blackmatrix7/ios_rule_script/GoogleFCM](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GoogleFCM) 组合  
-⑩ `geosite,games-cn,🎮 游戏服务` 源采用 [v2fly/domain-list-community/category-enhance-gaming@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-accelerator-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-accelerator-cn)、[v2fly/domain-list-community/category-game-platforms-download@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download)、[v2fly/domain-list-community/category-games-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-cn)、[blackmatrix7/ios_rule_script/GameDownloadCN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Game/GameDownloadCN) 和 [blackmatrix7/ios_rule_script/SteamCN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/SteamCN) 组合  
-⑪ `geosite,games,🕹️ 游戏平台` 源采用 [v2fly/domain-list-community/category-enhance-gaming](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-platforms-download](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download)、[v2fly/domain-list-community/category-games-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-!cn)、[blackmatrix7/ios_rule_script/Game](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Game) 和 [blackmatrix7/ios_rule_script/Game/GameDownload](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Game/GameDownload) 组合（删除了 `games-cn`）  
-⑫ `geosite,netflix,🎥 奈飞视频` 源采用 [v2fly/domain-list-community/netflix](https://github.com/v2fly/domain-list-community/blob/master/data/netflix) 和 [blackmatrix7/ios_rule_script/Netflix](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Netflix)（仅域名）组合  
-⑬ `geosite,disney,📽️ 迪士尼+` 源采用 [v2fly/domain-list-community/disney](https://github.com/v2fly/domain-list-community/blob/master/data/disney) 和 [blackmatrix7/ios_rule_script/Disney](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Disney) 组合  
-⑭ `geosite,max,🎞️ Max` 源采用 [v2fly/domain-list-community/hbo](https://github.com/v2fly/domain-list-community/blob/master/data/hbo) 和 [blackmatrix7/ios_rule_script/HBO](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/HBO) 组合  
-⑮ `geosite,primevideo,🎬 Prime Video` 源采用 [v2fly/domain-list-community/primevideo](https://github.com/v2fly/domain-list-community/blob/master/data/primevideo) 和 [blackmatrix7/ios_rule_script/PrimeVideo](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/PrimeVideo) 组合  
-⑯ `geosite,appletv,🍎 Apple TV+` 源采用 [v2fly/domain-list-community/apple-tvplus](https://github.com/v2fly/domain-list-community/blob/master/data/apple-tvplus) 和 [blackmatrix7/ios_rule_script/AppleTV](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleTV) 组合  
-⑰ `geosite,youtube,📹 油管视频` 源采用 [v2fly/domain-list-community/youtube](https://github.com/v2fly/domain-list-community/blob/master/data/youtube) 和 [blackmatrix7/ios_rule_script/YouTube](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/YouTube) 组合  
-⑱ `geosite,tiktok,🎵 TikTok` 源采用 [v2fly/domain-list-community/tiktok](https://github.com/v2fly/domain-list-community/blob/master/data/tiktok) 和 [blackmatrix7/ios_rule_script/TikTok](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/TikTok) 组合  
-⑲ `geosite,bilibili,📺 哔哩哔哩` 源采用 [v2fly/domain-list-community/bilibili](https://github.com/v2fly/domain-list-community/blob/master/data/bilibili) 和 [blackmatrix7/ios_rule_script/BiliBili](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/BiliBili) 组合  
-⑳ `geosite,spotify,🎶 Spotify` 源采用 [v2fly/domain-list-community/spotify](https://github.com/v2fly/domain-list-community/blob/master/data/spotify) 和 [blackmatrix7/ios_rule_script/Spotify](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Spotify) 组合  
-㉑ `geosite,media,🌍 国外媒体` 源采用 [blackmatrix7/ios_rule_script/GlobalMedia](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GlobalMedia)（删除了 `ai`）  
-㉒ `geosite,ai,🤖 AI 平台` 源采用 [v2fly/domain-list-community/category-ai-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn) 和 [ACL4SSR/ACL4SSR/AI.list](https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/Ruleset/AI.list) 组合  
-㉓ `geosite,networktest,📈 网络测试` 源采用 [v2fly/domain-list-community/test-ipv6](https://github.com/v2fly/domain-list-community/blob/master/data/test-ipv6)（删除了带有 `@cn` 的域名）、[v2fly/domain-list-community/category-speedtest](https://github.com/v2fly/domain-list-community/blob/master/data/category-speedtest)（删除了带有 `@cn` 的域名）、[v2fly/domain-list-community/category-ip-geo-detect](https://github.com/v2fly/domain-list-community/blob/master/data/category-ip-geo-detect)（删除了带有 `@cn` 的域名）和 [blackmatrix7/ios_rule_script/Speedtest](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Speedtest) 组合  
+⑨ `geosite,google-cn,🇬 谷歌服务` 源采用 [v2fly/domain-list-community/google@cn](https://github.com/v2fly/domain-list-community/blob/master/data/google)、[v2fly/domain-list-community/googlefcm](https://github.com/v2fly/domain-list-community/blob/master/data/googlefcm) 和 [felixonmars/dnsmasq-china-list/google.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/google.china.conf) 组合  
+⑩ `geosite,games-cn,🎮 游戏服务` 源采用 [v2fly/domain-list-community/category-enhance-gaming@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-accelerator-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-accelerator-cn)、[v2fly/domain-list-community/category-game-platforms-download@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download) 和 [v2fly/domain-list-community/category-games-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-cn) 组合  
+⑪ `geosite,games,🕹️ 游戏平台` 源采用 [v2fly/domain-list-community/category-enhance-gaming](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-platforms-download](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download) 和 [v2fly/domain-list-community/category-games-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-!cn) 组合  
+⑫ `geosite,netflix,🎥 奈飞视频` 源采用 [v2fly/domain-list-community/netflix](https://github.com/v2fly/domain-list-community/blob/master/data/netflix)  
+⑬ `geosite,disney,📽️ 迪士尼+` 源采用 [v2fly/domain-list-community/disney](https://github.com/v2fly/domain-list-community/blob/master/data/disney)  
+⑭ `geosite,max,🎞️ Max` 源采用 [v2fly/domain-list-community/hbo](https://github.com/v2fly/domain-list-community/blob/master/data/hbo)  
+⑮ `geosite,primevideo,🎬 Prime Video` 源采用 [v2fly/domain-list-community/primevideo](https://github.com/v2fly/domain-list-community/blob/master/data/primevideo)  
+⑯ `geosite,appletv,🍎 Apple TV+` 源采用 [v2fly/domain-list-community/apple-tvplus](https://github.com/v2fly/domain-list-community/blob/master/data/apple-tvplus)  
+⑰ `geosite,youtube,📹 油管视频` 源采用 [v2fly/domain-list-community/youtube](https://github.com/v2fly/domain-list-community/blob/master/data/youtube)  
+⑱ `geosite,tiktok,🎵 TikTok` 源采用 [v2fly/domain-list-community/tiktok](https://github.com/v2fly/domain-list-community/blob/master/data/tiktok)  
+⑲ `geosite,bilibili,📺 哔哩哔哩` 源采用 [v2fly/domain-list-community/bilibili](https://github.com/v2fly/domain-list-community/blob/master/data/bilibili)  
+⑳ `geosite,spotify,🎶 Spotify` 源采用 [v2fly/domain-list-community/spotify](https://github.com/v2fly/domain-list-community/blob/master/data/spotify)  
+㉑ `geosite,media,🌍 国外媒体` 源采用 [v2fly/domain-list-community/category-entertainment](https://github.com/v2fly/domain-list-community/blob/master/data/category-entertainment)（删除了 `games`）  
+㉒ `geosite,ai,🤖 AI 平台` 源采用 [v2fly/domain-list-community/category-ai-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn) 
+㉓ `geosite,networktest,📈 网络测试` 源采用 [v2fly/domain-list-community/test-ipv6](https://github.com/v2fly/domain-list-community/blob/master/data/test-ipv6)、[v2fly/domain-list-community/category-speedtest](https://github.com/v2fly/domain-list-community/blob/master/data/category-speedtest) 和 [v2fly/domain-list-community/category-ip-geo-detect](https://github.com/v2fly/domain-list-community/blob/master/data/category-ip-geo-detect) 组合（删除了带有 `@cn` 的域名）  
 ㉔ `geosite,tld-proxy,🌎 国外顶级域名` 源采用 [v2fly/domain-list-community/tld-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/tld-!cn)  
 ㉕ `geosite,gfw,🌎 国外域名` 源采用 [gfwlist](https://github.com/gfwlist/gfwlist)  
-㉖ `geosite,proxy,🌎 国外域名` 源采用 [v2fly/domain-list-community/geolocation-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-!cn)（删除了带有 `@cn` 和 `@ads` 的域名）和 [gfwlist](https://github.com/gfwlist/gfwlist) 组合  
-㉗ `geosite,cn,🇨🇳 国内域名` 源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（删除了带有 `@!cn` 和 `@ads` 的域名）和 [felixonmars/dnsmasq-china-list/accelerated-domains.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/accelerated-domains.china.conf)（删除了顶级域名匹配）组合（删除了 `proxy`）  
-㉘ `geosite,cn,🇨🇳 国内域名`（精简版）源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（删除了带有 `@!cn` 和 `@ads` 的域名）和 [blackmatrix7/ios_rule_script/China](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/China) 组合（删除了 `proxy`）  
+㉖ `geosite,proxy,🌎 国外域名` 源采用 [v2fly/domain-list-community/geolocation-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-!cn)（新增了“v2fly/domain-list-community/cn”中带有 `@!cn` 的域名，删除了带有 `@cn` 的域名）和 [gfwlist](https://github.com/gfwlist/gfwlist) 组合  
+㉗ `geosite,cn,🇨🇳 国内域名` 源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（新增了“v2fly/domain-list-community/geolocation-!cn”中带有 `@cn` 的域名，删除了带有 `@!cn` 的域名）和 [felixonmars/dnsmasq-china-list/accelerated-domains.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/accelerated-domains.china.conf)（删除了顶级域名匹配）组合（删除了 `proxy`）  
+㉘ `geosite,cn,🇨🇳 国内域名`（精简版）源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（新增了“v2fly/domain-list-community/geolocation-!cn”中带有 `@cn` 的域名，删除了带有 `@!cn` 的域名）（删除了 `proxy`）
 ㉙ `geoip,private,🔒 私有网络` 源采用 [DustinWin/geoip/config.json](https://github.com/DustinWin/geoip/blob/master/config.json) 中的 `input.type:private`  
-㉚ `geoip,cn,🀄️ 国内 IP` 源采用 [苍狼山庄/IPNetDB](https://ispip.clang.cn)、[gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) 和 [blackmatrix7/ios_rule_script/ChinaASN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge/ChinaASN) 组合  
+㉚ `geoip,cn,🀄️ 国内 IP` 源采用 [苍狼山庄/IPNetDB](https://ispip.clang.cn)、[gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) 和 [missuo/ASN-China](https://github.com/missuo/ASN-China/blob/main/ASN.China.list) 组合  
 ㉛ `geoip,telegram,📲 电报消息` 源采用 [GeoLite2-ASN-CSV/Telegram](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) 和 [Telegram IP 段](https://core.telegram.org/resources/cidr.txt)组合  
-㉜ `geoip,netflix,🎥 奈飞视频` 源采用 [GeoLite2-ASN-CSV/Netflix](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) 和 [blackmatrix7/ios_rule_script/Netflix](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Netflix)（Netflix_IP.txt）组合  
-㉝ `geoip,media,🌍 国外媒体` 源采用 [blackmatrix7/ios_rule_script/GlobalMedia](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GlobalMedia)（仅 IP）
+㉜ `geoip,netflix,🎥 奈飞视频` 源采用 [GeoLite2-ASN-CSV/Netflix](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data)
 ## 3. 文件下载
 **规则集文件包含的规则和下载地址对应关系如下表：**
 <table>
@@ -112,7 +111,7 @@
   </tr>
   <tr>
     <td>geoip.dat</td>
-    <td rowspan="3"><code>private</code>、<code>cn</code>、<code>telegram</code>、<code>netflix</code> 和 <code>media</code></td>
+    <td rowspan="3"><code>private</code>、<code>cn</code>、<code>telegram</code> 和 <code>netflix</code></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geoip.dat">点此下载</a></td>
     <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip.dat">点此下载</a></td>
@@ -131,7 +130,7 @@
   </tr>
   <tr>
     <td>geoip-lite.dat</td>
-    <td rowspan="3"><code>private</code>、<code>cn</code>、<code>telegram</code>、<del><code>netflix</code></del> 和 <del><code>media</code></del></td>
+    <td rowspan="3"><code>private</code>、<code>cn</code>、<code>telegram</code> 和 <del><code>netflix</code></del></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-lite.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geoip-lite.dat">点此下载</a></td>
     <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-lite.dat">点此下载</a></td>
@@ -363,39 +362,38 @@ rules:
 ② [sing-box 内核](https://github.com/SagerNet/sing-box) rule_set 规则集文件，格式有 `.json`（`"format": "source"`）和 `.srs`（`"format": "binary"`）
 ## 2. 数据源
 ① 每天凌晨 3 点（北京时间 UTC+8）自动构建，由上游项目 [DustinWin/domain-list-custom](https://github.com/DustinWin/domain-list-custom) 和 [DustinWin/geoip](https://github.com/DustinWin/geoip) 提供数据源，可查看[域名列表](https://github.com/DustinWin/domain-list-custom/tree/domains)和 [IP 段列表](https://github.com/DustinWin/geoip/tree/ips)  
-② `rule-set,fakeip-filter,📌 fakeip 过滤` 源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp)、[v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 和 [DustinWin/fake_ip_filter.list](https://github.com/DustinWin/ShellCrash/blob/dev/public/fake_ip_filter.list)（搭载 mihomo 内核或 sing-box 内核时，可使该规则集内的域名走 realip）  
+② `rule-set,fakeip-filter,📌 fakeip 过滤` 源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp)、[v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 和 [DustinWin/fake_ip_filter.list](https://github.com/juewuy/ShellCrash/blob/dev/public/fake_ip_filter.list)（搭载 mihomo 内核或 sing-box 内核时，可使该规则集内的域名走 realip）  
 ③ `rule-set,fakeip-filter-lite,📌 fakeip 过滤` 源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp) 和 [v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 组合（推荐搭配 [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) 且 DNS 配置 mix 混合模式时使用）  
 ④ `rule-set,ads,🛑 广告域名` 源采用 [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)  
-⑤ `rule-set,private,🔒 私有网络` 源采用 [v2fly/domain-list-community/private](https://github.com/v2fly/domain-list-community/blob/master/data/private) 和 [blackmatrix7/ios_rule_script/Lan](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Lan)（仅域名）组合，并添加主流 [Dashboard 在线面板](https://github.com/DustinWin/proxy-tools/releases/tag/Dashboard)域名（`yacd.metacubex.one`、`metacubex.github.io`、`metacubexd.pages.dev`、`zephyruso.github.io`、`board.zash.run.place`、`dash.sing-box.app` 和 `sing-box-dashboard.sagernet.org`）  
+⑤ `rule-set,private,🔒 私有网络` 源采用 [v2fly/domain-list-community/private](https://github.com/v2fly/domain-list-community/blob/master/data/private) ，并添加主流 [Dashboard 在线面板](https://github.com/DustinWin/proxy-tools/releases/tag/Dashboard)域名（`yacd.metacubex.one`、`metacubex.github.io`、`metacubexd.pages.dev`、~~`zephyruso.github.io`、`board.zash.run.place`~~（已下线）、`dash.sing-box.app` 和 `sing-box-dashboard.sagernet.org`）  
 ⑥ `rule-set,trackerslist,📋 Trackerslist` 源采用 [XIU2/TrackersListCollection](https://github.com/XIU2/TrackersListCollection/blob/master/all.txt)（仅域名）和 [ngosang/trackerslist](https://github.com/ngosang/trackerslist/blob/master/trackers_all.txt) 组合（若使用该规则集，仅需使其走 realip 即可）  
-⑦ `rule-set,applications,⬇️ 直连软件` 源采用 [blackmatrix7/ios_rule_script/Download](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Download) 和 [Loyalsoldier/clash-rules/applications.txt](https://github.com/Loyalsoldier/clash-rules/blob/release/applications.txt) 组合  
+⑦ `rule-set,applications,⬇️ 直连软件` 源采用 [Loyalsoldier/clash-rules/applications.txt](https://github.com/Loyalsoldier/clash-rules/blob/release/applications.txt)  
 ⑧ `rule-set,microsoft-cn,🪟 微软服务` 源采用 [v2fly/domain-list-community/microsoft@cn](https://github.com/v2fly/domain-list-community/blob/master/data/microsoft)  
 ⑨ `rule-set,apple-cn,🍎 苹果服务` 源采用 [v2fly/domain-list-community/apple@cn](https://github.com/v2fly/domain-list-community/blob/master/data/apple) 和 [felixonmars/dnsmasq-china-list/apple.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/apple.china.conf) 组合  
-⑩ `rule-set,google-cn,🇬 谷歌服务` 源采用 [v2fly/domain-list-community/google@cn](https://github.com/v2fly/domain-list-community/blob/master/data/google)、[felixonmars/dnsmasq-china-list/google.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/google.china.conf) 和 [blackmatrix7/ios_rule_script/GoogleFCM](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GoogleFCM) 组合  
-⑪ `rule-set,games-cn,🎮 游戏服务` 源采用 [v2fly/domain-list-community/category-enhance-gaming@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-accelerator-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-accelerator-cn)、[v2fly/domain-list-community/category-game-platforms-download@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download)、[v2fly/domain-list-community/category-games-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-cn)、[blackmatrix7/ios_rule_script/GameDownloadCN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Game/GameDownloadCN) 和 [blackmatrix7/ios_rule_script/SteamCN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/SteamCN) 组合  
-⑫ `rule-set,games,🕹️ 游戏平台` 源采用 [v2fly/domain-list-community/category-enhance-gaming](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-platforms-download](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download)、[v2fly/domain-list-community/category-games-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-!cn)、[blackmatrix7/ios_rule_script/Game](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Game) 和 [blackmatrix7/ios_rule_script/Game/GameDownload](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Game/GameDownload) 组合（删除了 `games-cn`）  
-⑬ `rule-set,netflix,🎥 奈飞视频` 源采用 [v2fly/domain-list-community/netflix](https://github.com/v2fly/domain-list-community/blob/master/data/netflix) 和 [blackmatrix7/ios_rule_script/Netflix](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Netflix)（仅域名）组合  
-⑭ `rule-set,disney,📽️ 迪士尼+` 源采用 [v2fly/domain-list-community/disney](https://github.com/v2fly/domain-list-community/blob/master/data/disney) 和 [blackmatrix7/ios_rule_script/Disney](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Disney) 组合  
-⑮ `rule-set,max,🎞️ Max` 源采用 [v2fly/domain-list-community/hbo](https://github.com/v2fly/domain-list-community/blob/master/data/hbo) 和 [blackmatrix7/ios_rule_script/HBO](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/HBO) 组合  
-⑯ `rule-set,primevideo,🎬 Prime Video` 源采用 [v2fly/domain-list-community/primevideo](https://github.com/v2fly/domain-list-community/blob/master/data/primevideo) 和 [blackmatrix7/ios_rule_script/PrimeVideo](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/PrimeVideo) 组合  
-⑰ `rule-set,appletv,🍎 Apple TV+` 源采用 [v2fly/domain-list-community/apple-tvplus](https://github.com/v2fly/domain-list-community/blob/master/data/apple-tvplus) 和 [blackmatrix7/ios_rule_script/AppleTV](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleTV) 组合  
-⑱ `rule-set,youtube,📹 油管视频` 源采用 [v2fly/domain-list-community/youtube](https://github.com/v2fly/domain-list-community/blob/master/data/youtube) 和 [blackmatrix7/ios_rule_script/YouTube](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/YouTube) 组合  
-⑲ `rule-set,tiktok,🎵 TikTok` 源采用 [v2fly/domain-list-community/tiktok](https://github.com/v2fly/domain-list-community/blob/master/data/tiktok) 和 [blackmatrix7/ios_rule_script/TikTok](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/TikTok) 组合  
-⑳ `rule-set,bilibili,📺 哔哩哔哩` 源采用 [v2fly/domain-list-community/bilibili](https://github.com/v2fly/domain-list-community/blob/master/data/bilibili) 和 [blackmatrix7/ios_rule_script/BiliBili](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/BiliBili) 组合  
-㉑ `rule-set,spotify,🎶 Spotify` 源采用 [v2fly/domain-list-community/spotify](https://github.com/v2fly/domain-list-community/blob/master/data/spotify) 和 [blackmatrix7/ios_rule_script/Spotify](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Spotify) 组合  
-㉒ `rule-set,media,🌍 国外媒体` 源采用 [blackmatrix7/ios_rule_script/GlobalMedia](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GlobalMedia)（删除了 `ai`）  
-㉓ `rule-set,ai,🤖 AI 平台` 源采用 [v2fly/domain-list-community/category-ai-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn) 和 [ACL4SSR/ACL4SSR/AI.list](https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/Ruleset/AI.list) 组合  
-㉔ `rule-set,networktest,📈 网络测试` 源采用 [v2fly/domain-list-community/test-ipv6](https://github.com/v2fly/domain-list-community/blob/master/data/test-ipv6)（删除了带有 `@cn` 的域名）、[v2fly/domain-list-community/category-speedtest](https://github.com/v2fly/domain-list-community/blob/master/data/category-speedtest)（删除了带有 `@cn` 的域名）、[v2fly/domain-list-community/category-ip-geo-detect](https://github.com/v2fly/domain-list-community/blob/master/data/category-ip-geo-detect)（删除了带有 `@cn` 的域名）和 [blackmatrix7/ios_rule_script/Speedtest](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Speedtest) 组合  
+⑩ `rule-set,google-cn,🇬 谷歌服务` 源采用 [v2fly/domain-list-community/google@cn](https://github.com/v2fly/domain-list-community/blob/master/data/google)、[v2fly/domain-list-community/googlefcm](https://github.com/v2fly/domain-list-community/blob/master/data/googlefcm) 和 [felixonmars/dnsmasq-china-list/google.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/google.china.conf) 组合  
+⑪ `rule-set,games-cn,🎮 游戏服务` 源采用 [v2fly/domain-list-community/category-enhance-gaming@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-accelerator-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-accelerator-cn)、[v2fly/domain-list-community/category-game-platforms-download@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download) 和 [v2fly/domain-list-community/category-games-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-cn) 组合  
+⑫ `rule-set,games,🕹️ 游戏平台` 源采用 [v2fly/domain-list-community/category-enhance-gaming](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-platforms-download](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download) 和 [v2fly/domain-list-community/category-games-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-!cn) 组合  
+⑬ `rule-set,netflix,🎥 奈飞视频` 源采用 [v2fly/domain-list-community/netflix](https://github.com/v2fly/domain-list-community/blob/master/data/netflix)  
+⑭ `rule-set,disney,📽️ 迪士尼+` 源采用 [v2fly/domain-list-community/disney](https://github.com/v2fly/domain-list-community/blob/master/data/disney)  
+⑮ `rule-set,max,🎞️ Max` 源采用 [v2fly/domain-list-community/hbo](https://github.com/v2fly/domain-list-community/blob/master/data/hbo)  
+⑯ `rule-set,primevideo,🎬 Prime Video` 源采用 [v2fly/domain-list-community/primevideo](https://github.com/v2fly/domain-list-community/blob/master/data/primevideo)  
+⑰ `rule-set,appletv,🍎 Apple TV+` 源采用 [v2fly/domain-list-community/apple-tvplus](https://github.com/v2fly/domain-list-community/blob/master/data/apple-tvplus)  
+⑱ `rule-set,youtube,📹 油管视频` 源采用 [v2fly/domain-list-community/youtube](https://github.com/v2fly/domain-list-community/blob/master/data/youtube)  
+⑲ `rule-set,tiktok,🎵 TikTok` 源采用 [v2fly/domain-list-community/tiktok](https://github.com/v2fly/domain-list-community/blob/master/data/tiktok)  
+⑳ `rule-set,bilibili,📺 哔哩哔哩` 源采用 [v2fly/domain-list-community/bilibili](https://github.com/v2fly/domain-list-community/blob/master/data/bilibili)  
+㉑ `rule-set,spotify,🎶 Spotify` 源采用 [v2fly/domain-list-community/spotify](https://github.com/v2fly/domain-list-community/blob/master/data/spotify)  
+㉒ `rule-set,media,🌍 国外媒体` 源采用 [v2fly/domain-list-community/category-entertainment](https://github.com/v2fly/domain-list-community/blob/master/data/category-entertainment)（删除了 `games`）  
+㉓ `rule-set,ai,🤖 AI 平台` 源采用 [v2fly/domain-list-community/category-ai-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn) 
+㉔ `rule-set,networktest,📈 网络测试` 源采用 [v2fly/domain-list-community/test-ipv6](https://github.com/v2fly/domain-list-community/blob/master/data/test-ipv6)、[v2fly/domain-list-community/category-speedtest](https://github.com/v2fly/domain-list-community/blob/master/data/category-speedtest) 和 [v2fly/domain-list-community/category-ip-geo-detect](https://github.com/v2fly/domain-list-community/blob/master/data/category-ip-geo-detect) 组合（删除了带有 `@cn` 的域名）  
 ㉕ `rule-set,tld-proxy,🌎 国外顶级域名` 源采用 [v2fly/domain-list-community/tld-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/tld-!cn)  
 ㉖ `rule-set,gfw,🌎 国外域名` 源采用 [gfwlist](https://github.com/gfwlist/gfwlist)  
-㉗ `rule-set,proxy,🌎 国外域名` 源采用 [v2fly/domain-list-community/geolocation-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-!cn)（删除了带有 `@cn` 和 `@ads` 的域名）和 [gfwlist](https://github.com/gfwlist/gfwlist) 组合  
-㉘ `rule-set,cn,🇨🇳 国内域名` 源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（删除了带有 `@!cn` 和 `@ads` 的域名）和 [felixonmars/dnsmasq-china-list/accelerated-domains.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/accelerated-domains.china.conf)（删除了顶级域名匹配）组合（删除了 `proxy`）  
-㉙ `rule-set,cn,🇨🇳 国内域名`（精简版）源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（删除了带有 `@!cn` 和 `@ads` 的域名）和 [blackmatrix7/ios_rule_script/China](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/China) 组合（删除了 `proxy`）  
+㉗ `rule-set,proxy,🌎 国外域名` 源采用 [v2fly/domain-list-community/geolocation-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-!cn)（新增了“v2fly/domain-list-community/cn”中带有 `@!cn` 的域名，删除了带有 `@cn` 的域名）和 [gfwlist](https://github.com/gfwlist/gfwlist) 组合  
+㉘ `rule-set,cn,🇨🇳 国内域名` 源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（新增了“v2fly/domain-list-community/geolocation-!cn”中带有 `@cn` 的域名，删除了带有 `@!cn` 的域名）和 [felixonmars/dnsmasq-china-list/accelerated-domains.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/accelerated-domains.china.conf)（删除了顶级域名匹配）组合（删除了 `proxy`）  
+㉙ `rule-set,cn,🇨🇳 国内域名`（精简版）源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（新增了“v2fly/domain-list-community/geolocation-!cn”中带有 `@cn` 的域名，删除了带有 `@!cn` 的域名）（删除了 `proxy`）
 ㉚ `rule-set,privateip,🔒 私有网络` 源采用 [DustinWin/geoip/config.json](https://github.com/DustinWin/geoip/blob/master/config.json) 中的 `input.type:private`  
-㉛ `rule-set,cnip,🀄️ 国内 IP` 源采用 [苍狼山庄/IPNetDB](https://ispip.clang.cn)、[gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) 和 [blackmatrix7/ios_rule_script/ChinaASN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge/ChinaASN) 组合  
+㉛ `rule-set,cnip,🀄️ 国内 IP` 源采用 [苍狼山庄/IPNetDB](https://ispip.clang.cn)、[gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) 和 [missuo/ASN-China](https://github.com/missuo/ASN-China/blob/main/ASN.China.list) 组合  
 ㉜ `rule-set,telegramip,📲 电报消息` 源采用 [GeoLite2-ASN-CSV/Telegram](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) 和 [Telegram IP 段](https://core.telegram.org/resources/cidr.txt)组合  
-㉝ `rule-set,netflixip,🎥 奈飞视频` 源采用 [GeoLite2-ASN-CSV/Netflix](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) 和 [blackmatrix7/ios_rule_script/Netflix](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Netflix)（Netflix_IP.txt）组合  
-㉞ `rule-set,mediaip,🌍 国外媒体` 源采用 [blackmatrix7/ios_rule_script/GlobalMedia](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GlobalMedia)（仅 IP）
+㉝ `rule-set,netflixip,🎥 奈飞视频` 源采用 [GeoLite2-ASN-CSV/Netflix](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data)
 ## 3. mihomo 内核文件使用
 <details>
 <summary>① emoji 图标版</summary>
@@ -702,14 +700,6 @@ rule-providers:
     url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/netflixip.mrs"
     interval: 86400
 
-  mediaip:
-    type: http
-    behavior: ipcidr
-    format: mrs
-    path: ./ruleset/mediaip.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/mediaip.mrs"
-    interval: 86400
-
 rules:
   - RULE-SET,private,🔒 私有网络
   - RULE-SET,ads,🛑 广告域名
@@ -739,7 +729,6 @@ rules:
   - RULE-SET,cnip,🀄️ 国内 IP
   - RULE-SET,telegramip,📲 电报消息,no-resolve
   - RULE-SET,netflixip,🎥 奈飞视频
-  - RULE-SET,mediaip,🌍 国外媒体
   - MATCH,🐟 漏网之鱼
 ```
 </details>
@@ -1048,14 +1037,6 @@ rule-providers:
     url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/netflixip.mrs"
     interval: 86400
 
-  mediaip:
-    type: http
-    behavior: ipcidr
-    format: mrs
-    path: ./ruleset/mediaip.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/mediaip.mrs"
-    interval: 86400
-
 rules:
   - RULE-SET,private,私有网络
   - RULE-SET,ads,广告域名
@@ -1085,7 +1066,6 @@ rules:
   - RULE-SET,cnip,国内 IP
   - RULE-SET,telegramip,电报消息,no-resolve
   - RULE-SET,netflixip,奈飞视频
-  - RULE-SET,mediaip,国外媒体
   - MATCH,漏网之鱼
 ```
 </details>
@@ -1170,8 +1150,7 @@ rules:
       { "rule_set": [ "privateip" ], "outbound": "🔒 私有网络" },
       { "rule_set": [ "cnip" ], "outbound": "🀄️ 国内 IP" },
       { "rule_set": [ "telegramip" ], "outbound": "📲 电报消息" },
-      { "rule_set": [ "netflixip" ], "outbound": "🎥 奈飞视频" },
-      { "rule_set": [ "mediaip" ], "outbound": "🌍 国外媒体" }
+      { "rule_set": [ "netflixip" ], "outbound": "🎥 奈飞视频" }
     ],
     "rule_set": [
       // 任选一
@@ -1401,13 +1380,6 @@ rules:
         "format": "binary",
         "path": "./ruleset/netflixip.srs",
         "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/netflixip.srs"
-      },
-      {
-        "tag": "mediaip",
-        "type": "remote",
-        "format": "binary",
-        "path": "./ruleset/mediaip.srs",
-        "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/mediaip.srs"
       }
     ]
   }
@@ -1493,8 +1465,7 @@ rules:
       { "rule_set": [ "privateip" ], "outbound": "私有网络" },
       { "rule_set": [ "cnip" ], "outbound": "国内 IP" },
       { "rule_set": [ "telegramip" ], "outbound": "电报消息" },
-      { "rule_set": [ "netflixip" ], "outbound": "奈飞视频" },
-      { "rule_set": [ "mediaip" ], "outbound": "国外媒体" }
+      { "rule_set": [ "netflixip" ], "outbound": "奈飞视频" }
     ],
     "rule_set": [
       // 任选一
@@ -1724,13 +1695,6 @@ rules:
         "format": "binary",
         "path": "./ruleset/netflixip.srs",
         "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/netflixip.srs"
-      },
-      {
-        "tag": "mediaip",
-        "type": "remote",
-        "format": "binary",
-        "path": "./ruleset/mediaip.srs",
-        "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/mediaip.srs"
       }
     ]
   }

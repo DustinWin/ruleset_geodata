@@ -126,7 +126,7 @@ jobs:
         run: |
           mkdir -p ./mihomo-ruleset/
           domains=(fakeip-filter fakeip-filter-lite ads private trackerslist microsoft-cn apple-cn google-cn games-cn games netflix disney max primevideo appletv youtube tiktok bilibili spotify media ai networktest tld-proxy gfw proxy cn cn-lite)
-          ips=(privateip cnip telegramip netflixip mediaip)
+          ips=(privateip cnip telegramip netflixip)
 
           for domain in "${domains[@]}"; do
             mkdir -p "./tools/domains/${domain}/"
@@ -143,7 +143,7 @@ jobs:
       - name: Download `sing-box` rule_set files
         run: |
           domains=(fakeip-filter fakeip-filter-lite ads private trackerslist microsoft-cn apple-cn google-cn games-cn games netflix disney max primevideo appletv youtube tiktok bilibili spotify media ai networktest tld-proxy gfw proxy cn cn-lite)
-          ips=(privateip cnip telegramip netflixip mediaip)
+          ips=(privateip cnip telegramip netflixip)
 
           for domain in "${domains[@]}"; do
             mkdir -p "./tools/rules/${domain}/"
