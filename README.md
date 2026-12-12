@@ -35,7 +35,7 @@
 ㉗ `geosite,cn,🇨🇳 国内域名` 源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（新增了“v2fly/domain-list-community/geolocation-!cn”中带有 `@cn` 的域名，删除了带有 `@!cn` 的域名）和 [felixonmars/dnsmasq-china-list/accelerated-domains.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/accelerated-domains.china.conf)（删除了顶级域名匹配）组合（删除了 `proxy`）  
 ㉘ `geosite,cn,🇨🇳 国内域名`（精简版）源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（新增了“v2fly/domain-list-community/geolocation-!cn”中带有 `@cn` 的域名，删除了带有 `@!cn` 的域名）（删除了 `proxy`）
 ㉙ `geoip,private,🔒 私有网络` 源采用 [DustinWin/geoip/config.json](https://github.com/DustinWin/geoip/blob/master/config.json) 中的 `input.type:private`  
-㉚ `geoip,cn,🀄️ 国内 IP` 源采用 [苍狼山庄/IPNetDB](https://ispip.clang.cn)、[gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) 和 [missuo/ASN-China](https://github.com/missuo/ASN-China/blob/main/ASN.China.list) 组合  
+㉚ `geoip,cn,🀄️ 国内 IP` 源采用 [gaoyifan/china-operator-ip/china-rir46.txt](https://github.com/gaoyifan/china-operator-ip/blob/ip-lists/china-rir46.txt)、[苍狼山庄/IPNetDB/all_cn_ipv46.txt](https://ispip.clang.cn/all_cn_ipv46.txt) 和 [missuo/ASN-China](https://github.com/missuo/ASN-China/blob/main/ASN.China.list) 组合  
 ㉛ `geoip,telegram,📲 电报消息` 源采用 [GeoLite2-ASN-CSV/Telegram](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) 和 [Telegram IP 段](https://core.telegram.org/resources/cidr.txt)组合  
 ㉜ `geoip,netflix,🎥 奈飞视频` 源采用 [GeoLite2-ASN-CSV/Netflix](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data)
 ## 3. 文件下载
@@ -391,7 +391,7 @@ rules:
 ㉘ `rule-set,cn,🇨🇳 国内域名` 源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（新增了“v2fly/domain-list-community/geolocation-!cn”中带有 `@cn` 的域名，删除了带有 `@!cn` 的域名）和 [felixonmars/dnsmasq-china-list/accelerated-domains.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/accelerated-domains.china.conf)（删除了顶级域名匹配）组合（删除了 `proxy`）  
 ㉙ `rule-set,cn,🇨🇳 国内域名`（精简版）源采用 [v2fly/domain-list-community/cn](https://github.com/v2fly/domain-list-community/blob/master/data/cn)（新增了“v2fly/domain-list-community/geolocation-!cn”中带有 `@cn` 的域名，删除了带有 `@!cn` 的域名）（删除了 `proxy`）
 ㉚ `rule-set,privateip,🔒 私有网络` 源采用 [DustinWin/geoip/config.json](https://github.com/DustinWin/geoip/blob/master/config.json) 中的 `input.type:private`  
-㉛ `rule-set,cnip,🀄️ 国内 IP` 源采用 [苍狼山庄/IPNetDB](https://ispip.clang.cn)、[gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) 和 [missuo/ASN-China](https://github.com/missuo/ASN-China/blob/main/ASN.China.list) 组合  
+㉛ `rule-set,cnip,🀄️ 国内 IP` 源采用 [gaoyifan/china-operator-ip/china-rir46.txt](https://github.com/gaoyifan/china-operator-ip/blob/ip-lists/china-rir46.txt) 和[苍狼山庄/IPNetDB/all_cn_ipv46.txt](https://ispip.clang.cn/all_cn_ipv46.txt) 组合  
 ㉜ `rule-set,telegramip,📲 电报消息` 源采用 [GeoLite2-ASN-CSV/Telegram](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) 和 [Telegram IP 段](https://core.telegram.org/resources/cidr.txt)组合  
 ㉝ `rule-set,netflixip,🎥 奈飞视频` 源采用 [GeoLite2-ASN-CSV/Netflix](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data)
 ## 3. mihomo 内核文件使用
