@@ -23,10 +23,10 @@ jobs:
         run: |
           echo "update_version=$(date -d '+8 hours' +%Y-%m-%d)" >> "${GITHUB_ENV}"
           echo "singbox_core_release_version=$(curl -fsSL https://api.github.com/repos/reF1nd/sing-box/tags?per_page=100 | jq -r '.[].name' | grep -P '^v?[0-9]+\.[0-9]+\.[0-9]+-reF1nd.*' | head -n 1 | awk -F'[v.-]' '{print $2"."$3".0"}')" >> "${GITHUB_ENV}"
-          echo "singbox_core_latest_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box/reF1nd-testing/docs/configuration/rule-set/source-format.md | awk '/\*/ {last=$0} END {print last}' | sed -n 's/.*\([0-9]\+\.[0-9]\+\.[0-9]\+\).*/\1/p')" >> "${GITHUB_ENV}"
-          echo "singbox_core_compatible_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box/reF1nd-testing/docs/configuration/rule-set/source-format.md | awk '/\*/{lines[++count]=$0} END{print lines[count-1]}' | sed -n 's/.*\([0-9]\+\.[0-9]\+\.[0-9]\+\).*/\1/p')" >> "${GITHUB_ENV}"
-          echo "singbox_rules_latest_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box/reF1nd-testing/docs/configuration/rule-set/source-format.md | awk '/\*/ {last=$0} END {print last}' | sed -n 's/^* \([0-9]\+\):.*/\1/p')" >> "${GITHUB_ENV}"
-          echo "singbox_rules_compatible_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box/reF1nd-testing/docs/configuration/rule-set/source-format.md | awk '/\*/{lines[++count]=$0} END{print lines[count-1]}' | sed -n 's/^* \([0-9]\+\):.*/\1/p')" >> "${GITHUB_ENV}"
+          echo "singbox_core_latest_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box-docs/reF1nd-main/content/docs/configuration/rule-set/source-format.mdx | awk '/\* [0-9]/ {last=$0} END {print last}' | sed -n 's/.*\([0-9]\+\.[0-9]\+\.[0-9]\+\).*/\1/p')" >> "${GITHUB_ENV}"
+          echo "singbox_core_compatible_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box-docs/reF1nd-main/content/docs/configuration/rule-set/source-format.mdx | awk '/\* [0-9]/{lines[++count]=$0} END{print lines[count-1]}' | sed -n 's/.*\([0-9]\+\.[0-9]\+\.[0-9]\+\).*/\1/p')" >> "${GITHUB_ENV}"
+          echo "singbox_rules_latest_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box-docs/reF1nd-main/content/docs/configuration/rule-set/source-format.mdx | awk '/\* [0-9]/ {last=$0} END {print last}' | sed -n 's/^* \([0-9]\+\):.*/\1/p')" >> "${GITHUB_ENV}"
+          echo "singbox_rules_compatible_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box-docs/reF1nd-main/content/docs/configuration/rule-set/source-format.mdx | awk '/\* [0-9]/{lines[++count]=$0} END{print lines[count-1]}' | sed -n 's/^* \([0-9]\+\):.*/\1/p')" >> "${GITHUB_ENV}"
           echo "domains_download_url=https://github.com/DustinWin/domain-list-custom/releases/download/domains" >> "${GITHUB_ENV}"
           echo "ips_download_url=https://github.com/DustinWin/geoip/releases/download/ips" >> "${GITHUB_ENV}"
         shell: bash
