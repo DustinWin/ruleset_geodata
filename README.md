@@ -10,12 +10,12 @@
 ② `geosite,fakeip-filter,📌 fakeip 过滤` 源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp)、[v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 和 [DustinWin/fake_ip_filter.list](https://github.com/juewuy/ShellCrash/blob/dev/public/fake_ip_filter.list) 组合（搭载 mihomo 内核或 sing-box 内核时，可使该规则集内的域名走 realip）  
 ③ `geosite,fakeip-filter,📌 fakeip 过滤` （精简版）源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp) 和 [v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 组合（推荐搭配 [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) 且 DNS 配置 mix 混合模式时使用）  
 ④ `geosite,ads,🛑 广告域名` 源采用 [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)  
-⑤ `geosite,private,🔒 私有网络` 源采用 [v2fly/domain-list-community/private](https://github.com/v2fly/domain-list-community/blob/master/data/private) ，并添加主流 [Dashboard 在线面板](https://github.com/DustinWin/proxy-tools/releases/tag/Dashboard)域名（`yacd.metacubex.one`、`metacubex.github.io`、`metacubexd.pages.dev`、~~`zephyruso.github.io`、`board.zash.run.place`~~（已下线）、`dash.sing-box.app` 和 `sing-box-dashboard.sagernet.org`）  
+⑤ `geosite,private,🔒 私有网络` 源采用 [v2fly/domain-list-community/private](https://github.com/v2fly/domain-list-community/blob/master/data/private) 和 [ACL4SSR/LocalAreaNetwork](https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/LocalAreaNetwork.list) 组合，并添加主流 [Dashboard 在线面板](https://github.com/DustinWin/proxy-tools/releases/tag/Dashboard)域名（`yacd.metacubex.one`、`metacubex.github.io`、`metacubexd.pages.dev`、~~`zephyruso.github.io`、`board.zash.run.place`~~（已下线）、`dash.sing-box.app` 和 `sing-box-dashboard.sagernet.org`）  
 ⑥ `geosite,trackerslist,📋 Trackerslist` 源采用 [XIU2/TrackersListCollection](https://github.com/XIU2/TrackersListCollection/blob/master/all.txt)（仅域名）和 [ngosang/trackerslist](https://github.com/ngosang/trackerslist/blob/master/trackers_all.txt) 组合（若使用该规则集，仅需使其走 realip 即可）  
 ⑦ `geosite,microsoft-cn,🪟 微软服务` 源采用 [v2fly/domain-list-community/microsoft@cn](https://github.com/v2fly/domain-list-community/blob/master/data/microsoft)  
 ⑧ `geosite,apple-cn,🍎 苹果服务` 源采用 [v2fly/domain-list-community/apple@cn](https://github.com/v2fly/domain-list-community/blob/master/data/apple) 和 [felixonmars/dnsmasq-china-list/apple.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/apple.china.conf) 组合  
 ⑨ `geosite,google-cn,🇬 谷歌服务` 源采用 [v2fly/domain-list-community/google@cn](https://github.com/v2fly/domain-list-community/blob/master/data/google)、[v2fly/domain-list-community/googlefcm](https://github.com/v2fly/domain-list-community/blob/master/data/googlefcm) 和 [felixonmars/dnsmasq-china-list/google.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/google.china.conf) 组合  
-⑩ `geosite,games-cn,🎮 游戏服务` 源采用 [v2fly/domain-list-community/category-enhance-gaming@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-accelerator-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-accelerator-cn)、[v2fly/domain-list-community/category-game-platforms-download@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download) 和 [v2fly/domain-list-community/category-games-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-cn) 组合  
+⑩ `geosite,games-cn,🎮 游戏服务` 源采用 [v2fly/domain-list-community/category-enhance-gaming@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-accelerator-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-accelerator-cn)、[v2fly/domain-list-community/category-game-platforms-download@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download)、[v2fly/domain-list-community/category-games-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-cn)、[v2fly/domain-list-community/steam@cn](https://github.com/v2fly/domain-list-community/blob/master/data/steam) 和 [ACL4SSR/SteamCN](https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/Ruleset/SteamCN.list) 组合  
 ⑪ `geosite,games,🕹️ 游戏平台` 源采用 [v2fly/domain-list-community/category-enhance-gaming](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-platforms-download](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download) 和 [v2fly/domain-list-community/category-games-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-!cn) 组合  
 ⑫ `geosite,netflix,🎥 奈飞视频` 源采用 [v2fly/domain-list-community/netflix](https://github.com/v2fly/domain-list-community/blob/master/data/netflix)  
 ⑬ `geosite,disney,📽️ 迪士尼+` 源采用 [v2fly/domain-list-community/disney](https://github.com/v2fly/domain-list-community/blob/master/data/disney)  
@@ -53,106 +53,106 @@
     <td><code>fakeip-filter</code>、<code>ads</code>、<code>private</code>、<code>trackerslist</code>、<code>microsoft-cn</code>、<code>apple-cn</code>、<code>google-cn</code>、<code>games-cn</code>、<code>games</code>、<code>netflix</code>、<code>disney</code>、<code>max</code>、<code>primevideo</code>、<code>appletv</code>、<code>youtube</code>、<code>tiktok</code>、<code>bilibili</code>、<code>spotify</code>、<code>media</code>、<code>ai</code>、<code>networktest</code>、<code>tld-proxy</code>、<code>gfw</code>、<code>proxy</code> 和 <code>cn</code></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-all.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geosite-all.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-all.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-all.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>geosite-all-lite.dat</td>
     <td><code>fakeip-filter</code>（精简版）、<del><code>ads</code></del>、<code>private</code>、<code>trackerslist</code>、<code>microsoft-cn</code>、<code>apple-cn</code>、<code>google-cn</code>、<code>games-cn</code>、<code>games</code>、<code>netflix</code>、<code>disney</code>、<code>max</code>、<code>primevideo</code>、<code>appletv</code>、<code>youtube</code>、<code>tiktok</code>、<code>bilibili</code>、<code>spotify</code>、<code>media</code>、<code>ai</code>、<code>networktest</code>、<code>tld-proxy</code>、<code>gfw</code>、<code>proxy</code> 和 <code>cn</code></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-all-lite.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geosite-all-lite.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-all-lite.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-all-lite.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>geosite.dat</td>
     <td><code>fakeip-filter</code>、<code>ads</code>、<code>private</code>、<del><code>trackerslist</code></del>、<code>microsoft-cn</code>、<code>apple-cn</code>、<code>google-cn</code>、<code>games-cn</code>、<code>games</code>、<del><code>netflix</code>、<code>disney</code>、<code>max</code>、<code>primevideo</code>、<code>appletv</code>、<code>youtube</code>、<code>tiktok</code>、<code>bilibili</code>、<code>spotify</code>、<code>media</code></del>、<code>ai</code>、<code>networktest</code>、<code>tld-proxy</code>、<code>gfw</code>、<code>proxy</code> 和 <code>cn</code></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geosite.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>geosite-lite.dat</td>
     <td><code>fakeip-filter</code>（精简版）、<del><code>ads</code></del>、<code>private</code>、<del><code>trackerslist</code></del>、<code>microsoft-cn</code>、<code>apple-cn</code>、<code>google-cn</code>、<code>games-cn</code>、<code>games</code>、<del><code>netflix</code>、<code>disney</code>、<code>max</code>、<code>primevideo</code>、<code>appletv</code>、<code>youtube</code>、<code>tiktok</code>、<code>bilibili</code>、<code>spotify</code>、<code>media</code></del>、<code>ai</code>、<code>networktest</code>、<code>tld-proxy</code>、<code>gfw</code>、<code>proxy</code> 和 <code>cn</code></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-lite.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geosite-lite.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-lite.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-lite.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>geosite-mini.dat</td>
     <td><del><code>fakeip-filter</code>、<code>ads</code></del>、<code>private</code>、<del><code>trackerslist</code></del>、<code>microsoft-cn</code>、<code>apple-cn</code>、<code>google-cn</code>、<code>games-cn</code>、<del><code>games</code>、<code>netflix</code>、<code>disney</code>、<code>max</code>、<code>primevideo</code>、<code>appletv</code>、<code>youtube</code>、<code>tiktok</code>、<code>bilibili</code>、<code>spotify</code>、<code>media</code>、<code>ai</code>、<code>networktest</code>、<code>tld-proxy</code></del>、<code>gfw</code>、<del><code>proxy</code></del> 和 <code>cn</code>（精简版）</td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-mini.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geosite-mini.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-mini.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geosite-mini.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip-all.dat</td>
     <td rowspan="3" align="center"><a href="https://github.com/Loyalsoldier/geoip/tree/release/text">点此查看</a></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-all.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geoip-all.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-all.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-all.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>Country-all.mmdb</td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-all.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/Country-all.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-all.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-all.mmdb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip-all.metadb</td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-all.metadb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geoip-all.metadb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-all.metadb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-all.metadb">点此下载</a></td>
   </tr>
   <tr>
     <td>Country-ASN-all.mmdb</td>
     <td><code>cloudflare</code></del>、<code>cloudfront</code>、<code>facebook</code>、<code>fastly</code>、<code>google</code>、<code>netflix</code>、<code>telegram</code> 和 <code>twitter</code>，具体可<a href="https://github.com/Loyalsoldier/geoip/blob/master/config.json#L124">点此查看</a></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip.dat</td>
     <td rowspan="3"><code>private</code>、<code>cn</code>、<code>telegram</code> 和 <code>netflix</code></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geoip.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>Country.mmdb</td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/Country.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country.mmdb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip.metadb</td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip.metadb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geoip.metadb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip.metadb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip.metadb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip-lite.dat</td>
     <td rowspan="3"><code>private</code>、<code>cn</code>、<code>telegram</code> 和 <del><code>netflix</code></del></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-lite.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geoip-lite.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-lite.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-lite.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>Country-lite.mmdb</td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-lite.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/Country-lite.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-lite.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-lite.mmdb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip-lite.metadb</td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-lite.metadb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/geoip-lite.metadb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-lite.metadb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/geoip-lite.metadb">点此下载</a></td>
   </tr>
   <tr>
     <td>Country-ASN.mmdb</td>
     <td><code>telegram</code> 和 <code>netflix</code>，具体可<a href="https://github.com/DustinWin/geoip/blob/master/config.json#L73">点此查看</a></td>
     <td><a href="https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-ASN.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-geodata/Country-ASN.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-ASN.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-geodata/Country-ASN.mmdb">点此下载</a></td>
   </tr>
 </table>
 
@@ -365,13 +365,13 @@ rules:
 ② `rule-set,fakeip-filter,📌 fakeip 过滤` 源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp)、[v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 和 [DustinWin/fake_ip_filter.list](https://github.com/juewuy/ShellCrash/blob/dev/public/fake_ip_filter.list)（搭载 mihomo 内核或 sing-box 内核时，可使该规则集内的域名走 realip）  
 ③ `rule-set,fakeip-filter-lite,📌 fakeip 过滤` 源采用 [v2fly/domain-list-community/category-ntp](https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp) 和 [v2fly/domain-list-community/category-stun](https://github.com/v2fly/domain-list-community/blob/master/data/category-stun) 组合（推荐搭配 [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) 且 DNS 配置 mix 混合模式时使用）  
 ④ `rule-set,ads,🛑 广告域名` 源采用 [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)  
-⑤ `rule-set,private,🔒 私有网络` 源采用 [v2fly/domain-list-community/private](https://github.com/v2fly/domain-list-community/blob/master/data/private) ，并添加主流 [Dashboard 在线面板](https://github.com/DustinWin/proxy-tools/releases/tag/Dashboard)域名（`yacd.metacubex.one`、`metacubex.github.io`、`metacubexd.pages.dev`、~~`zephyruso.github.io`、`board.zash.run.place`~~（已下线）、`dash.sing-box.app` 和 `sing-box-dashboard.sagernet.org`）  
+⑤ `rule-set,private,🔒 私有网络` 源采用 [v2fly/domain-list-community/private](https://github.com/v2fly/domain-list-community/blob/master/data/private) 和 [ACL4SSR/LocalAreaNetwork](https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/LocalAreaNetwork.list) 组合，并添加主流 [Dashboard 在线面板](https://github.com/DustinWin/proxy-tools/releases/tag/Dashboard)域名（`yacd.metacubex.one`、`metacubex.github.io`、`metacubexd.pages.dev`、~~`zephyruso.github.io`、`board.zash.run.place`~~（已下线）、`dash.sing-box.app` 和 `sing-box-dashboard.sagernet.org`）  
 ⑥ `rule-set,trackerslist,📋 Trackerslist` 源采用 [XIU2/TrackersListCollection](https://github.com/XIU2/TrackersListCollection/blob/master/all.txt)（仅域名）和 [ngosang/trackerslist](https://github.com/ngosang/trackerslist/blob/master/trackers_all.txt) 组合（若使用该规则集，仅需使其走 realip 即可）  
-⑦ `rule-set,applications,⬇️ 直连软件` 源采用 [Loyalsoldier/clash-rules/applications.txt](https://github.com/Loyalsoldier/clash-rules/blob/release/applications.txt)  
+⑦ `rule-set,applications,⬇️ 直连软件` 源采用 [Loyalsoldier/clash-rules/applications.txt](https://github.com/Loyalsoldier/clash-rules/blob/release/applications.txt) 和 [ACL4SSR/Download](https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/Ruleset/Download.list) 组合  
 ⑧ `rule-set,microsoft-cn,🪟 微软服务` 源采用 [v2fly/domain-list-community/microsoft@cn](https://github.com/v2fly/domain-list-community/blob/master/data/microsoft)  
 ⑨ `rule-set,apple-cn,🍎 苹果服务` 源采用 [v2fly/domain-list-community/apple@cn](https://github.com/v2fly/domain-list-community/blob/master/data/apple) 和 [felixonmars/dnsmasq-china-list/apple.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/apple.china.conf) 组合  
 ⑩ `rule-set,google-cn,🇬 谷歌服务` 源采用 [v2fly/domain-list-community/google@cn](https://github.com/v2fly/domain-list-community/blob/master/data/google)、[v2fly/domain-list-community/googlefcm](https://github.com/v2fly/domain-list-community/blob/master/data/googlefcm) 和 [felixonmars/dnsmasq-china-list/google.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/google.china.conf) 组合  
-⑪ `rule-set,games-cn,🎮 游戏服务` 源采用 [v2fly/domain-list-community/category-enhance-gaming@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-accelerator-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-accelerator-cn)、[v2fly/domain-list-community/category-game-platforms-download@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download) 和 [v2fly/domain-list-community/category-games-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-cn) 组合  
+⑪ `rule-set,games-cn,🎮 游戏服务` 源采用 [v2fly/domain-list-community/category-enhance-gaming@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-accelerator-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-accelerator-cn)、[v2fly/domain-list-community/category-game-platforms-download@cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download)、[v2fly/domain-list-community/category-games-cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-cn)、[v2fly/domain-list-community/steam@cn](https://github.com/v2fly/domain-list-community/blob/master/data/steam) 和 [ACL4SSR/SteamCN](https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/Ruleset/SteamCN.list) 组合  
 ⑫ `rule-set,games,🕹️ 游戏平台` 源采用 [v2fly/domain-list-community/category-enhance-gaming](https://github.com/v2fly/domain-list-community/blob/master/data/category-enhance-gaming)、[v2fly/domain-list-community/category-game-platforms-download](https://github.com/v2fly/domain-list-community/blob/master/data/category-game-platforms-download) 和 [v2fly/domain-list-community/category-games-!cn](https://github.com/v2fly/domain-list-community/blob/master/data/category-games-!cn) 组合  
 ⑬ `rule-set,netflix,🎥 奈飞视频` 源采用 [v2fly/domain-list-community/netflix](https://github.com/v2fly/domain-list-community/blob/master/data/netflix)  
 ⑭ `rule-set,disney,📽️ 迪士尼+` 源采用 [v2fly/domain-list-community/disney](https://github.com/v2fly/domain-list-community/blob/master/data/disney)  
@@ -1719,63 +1719,63 @@ rules:
     <td>全分组规则，包含所有规则集，如<a href="https://www.netflix.com">奈飞</a>、<a href="https://www.youtube.com">油管</a>等国外媒体和游戏平台分流</td>
     <td><a href="https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Full.ini">点此查看</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@main/rule_templates/DustinWin_Full.ini">点此查看</a></td>
-    <td><a href="https://ghfast.top/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Full.ini">点此查看</a></td>
+    <td><a href="https://gh-proxy.com/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Full.ini">点此查看</a></td>
   </tr>
   <tr>
     <td>DustinWin_Full_NoAds.ini</td>
     <td>无广告全分组规则，包含所有规则集但去掉了广告规则集</td>
     <td><a href="https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Full_NoAds.ini">点此查看</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@main/rule_templates/DustinWin_Full_NoAds.ini">点此查看</a></td>
-    <td><a href="https://ghfast.top/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Full_NoAds.ini">点此查看</a></td>
+    <td><a href="https://gh-proxy.com/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Full_NoAds.ini">点此查看</a></td>
   </tr>
   <tr>
     <td>DustinWin_Lite.ini</td>
     <td>精简规则，不包含游戏平台和奈飞、油管等国外媒体分流</td>
     <td><a href="https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Lite.ini">点此查看</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@main/rule_templates/DustinWin_Lite.ini">点此查看</a></td>
-    <td><a href="https://ghfast.top/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Lite.ini">点此查看</a></td>
+    <td><a href="https://gh-proxy.com/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Lite.ini">点此查看</a></td>
   </tr>
   <tr>
     <td>DustinWin_Lite_NoAds.ini</td>
     <td>无广告精简规则，不包含游戏平台和奈飞、油管等国外媒体分流且去掉了广告规则集</td>
     <td><a href="https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Lite_NoAds.ini">点此查看</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@main/rule_templates/DustinWin_Lite_NoAds.ini">点此查看</a></td>
-    <td><a href="https://ghfast.top/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Lite_NoAds.ini">点此查看</a></td>
+    <td><a href="https://gh-proxy.com/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Lite_NoAds.ini">点此查看</a></td>
   </tr>
   <tr>
     <td>DustinWin_Blacklist.ini</td>
     <td>黑名单模式规则，GFW 模式，包含 <code>gfw</code> 分流</td>
     <td><a href="https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Blacklist.ini">点此查看</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@main/rule_templates/DustinWin_Blacklist.ini">点此查看</a></td>
-    <td><a href="https://ghfast.top/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Blacklist.ini">点此查看</a></td>
+    <td><a href="https://gh-proxy.com/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Blacklist.ini">点此查看</a></td>
   </tr>
   <tr>
     <td>DustinWin_Blacklist_NoAds.ini</td>
     <td>无广告黑名单模式规则，GFW 模式但去掉了广告规则集</td>
     <td><a href="https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Blacklist_NoAds.ini">点此查看</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@main/rule_templates/DustinWin_Blacklist_NoAds.ini">点此查看</a></td>
-    <td><a href="https://ghfast.top/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Blacklist_NoAds.ini">点此查看</a></td>
+    <td><a href="https://gh-proxy.com/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Blacklist_NoAds.ini">点此查看</a></td>
   </tr>
   <tr>
     <td>DustinWin_Blacklist_BestCF.ini</td>
     <td>Cloudflare 优选专用黑名单模式规则，GFW 模式但去掉了广告规则集且仅适用于 <a href="https://github.com/DustinWin/BestCF">Cloudflare 优选</a>项目</td>
     <td><a href="https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Blacklist_BestCF.ini">点此查看</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@main/rule_templates/DustinWin_Blacklist_BestCF.ini">点此查看</a></td>
-    <td><a href="https://ghfast.top/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Blacklist_BestCF.ini">点此查看</a></td>
+    <td><a href="https://gh-proxy.com/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Blacklist_BestCF.ini">点此查看</a></td>
   </tr>
   <tr>
     <td>DustinWin_Light.ini</td>
     <td>轻量规则，仅包含国内外域名（精简版）和国内 IP 分流</td>
     <td><a href="https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Light.ini">点此查看</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@main/rule_templates/DustinWin_Light.ini">点此查看</a></td>
-    <td><a href="https://ghfast.top/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Light.ini">点此查看</a></td>
+    <td><a href="https://gh-proxy.com/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Light.ini">点此查看</a></td>
   </tr>
   <tr>
     <td>DustinWin_Nano.ini</td>
     <td>极简规则，仅包含国内 IP 分流</td>
     <td><a href="https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Nano.ini">点此查看</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@main/rule_templates/DustinWin_Nano.ini">点此查看</a></td>
-    <td><a href="https://ghfast.top/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Nano.ini">点此查看</a></td>
+    <td><a href="https://gh-proxy.com/https://raw.githubusercontent.com/DustinWin/ruleset_geodata/main/rule_templates/DustinWin_Nano.ini">点此查看</a></td>
   </tr>
 </table>
 
