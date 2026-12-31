@@ -22,7 +22,7 @@ jobs:
       - name: Set variables
         run: |
           echo "update_version=$(date -d '+8 hours' +%Y-%m-%d)" >> "${GITHUB_ENV}"
-          echo "singbox_core_release_version=$(curl -fsSL https://api.github.com/repos/reF1nd/sing-box/tags?per_page=100 | jq -r '.[].name' | grep -P '^v?[0-9]+\.[0-9]+\.[0-9]+-reF1nd.*' | head -n 1 | awk -F'[v.-]' '{print $2"."$3".0"}')" >> "${GITHUB_ENV}"
+          echo "singbox_core_release_version=$(curl -fsSL --connect-timeout 5 --retry 5 -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/reF1nd/sing-box/tags?per_page=100 | jq -r '.[].name' | grep -P '^v?[0-9]+\.[0-9]+\.[0-9]+-reF1nd.*' | head -n 1 | awk -F'[v.-]' '{print $2"."$3".0"}')" >> "${GITHUB_ENV}"
           echo "singbox_core_latest_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box-docs/reF1nd-main/content/docs/configuration/rule-set/source-format.mdx | awk '/\* [0-9]/ {last=$0} END {print last}' | sed -n 's/.*\([0-9]\+\.[0-9]\+\.[0-9]\+\).*/\1/p')" >> "${GITHUB_ENV}"
           echo "singbox_core_compatible_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box-docs/reF1nd-main/content/docs/configuration/rule-set/source-format.mdx | awk '/\* [0-9]/{lines[++count]=$0} END{print lines[count-1]}' | sed -n 's/.*\([0-9]\+\.[0-9]\+\.[0-9]\+\).*/\1/p')" >> "${GITHUB_ENV}"
           echo "singbox_rules_latest_version=$(curl -fsSL https://raw.githubusercontent.com/reF1nd/sing-box-docs/reF1nd-main/content/docs/configuration/rule-set/source-format.mdx | awk '/\* [0-9]/ {last=$0} END {print last}' | sed -n 's/^* \([0-9]\+\):.*/\1/p')" >> "${GITHUB_ENV}"
@@ -101,14 +101,14 @@ jobs:
         run: |
           mkdir -p ./mihomo-geodata/
           # Download mihomo geoip files (.mmdb)
-          mihomo_mmdb=($(curl -fsSL https://api.github.com/repos/DustinWin/geoip/releases | awk '/"browser_download_url"/' | awk '/.mmdb/' | awk -F '"' '{print $4}'))
+          mihomo_mmdb=($(curl -fsSL --connect-timeout 5 --retry 5 -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/DustinWin/geoip/releases | awk '/"browser_download_url"/' | awk '/.mmdb/' | awk -F '"' '{print $4}'))
           count_mihomo_mmdb=${#mihomo_mmdb[@]}
           for ((i = 0; i < count_mihomo_mmdb; i++)); do
             wget -q -P ./mihomo-geodata/ "${mihomo_mmdb[i]}"
           done
 
           # Download `mihomo` other geoip files (except .mmdb)
-          mihomo_others=($(curl -fsSL https://api.github.com/repos/DustinWin/geoip/releases | awk '/"browser_download_url"/' | awk '/\/mihomo-geodata\//' | awk '!/\.mmdb/' | awk -F '"' '{print $4}'))
+          mihomo_others=($(curl -fsSL --connect-timeout 5 --retry 5 -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/DustinWin/geoip/releases | awk '/"browser_download_url"/' | awk '/\/mihomo-geodata\//' | awk '!/\.mmdb/' | awk -F '"' '{print $4}'))
           count_mihomo_others=${#mihomo_others[@]}
           for ((i = 0; i < count_mihomo_others; i++)); do
             wget -q -P ./community/ "${mihomo_others[i]}"
